@@ -132,6 +132,7 @@ export default defineNuxtModule({
     addPlugin(resolve('plugins/posthog.js'))
     addPlugin(resolve('plugins/sentry-user.js'))
     addPlugin(resolve('plugins/vueDatepicker.js'))
+    addPlugin(resolve('plugins/pwaInstall.client.js'))
     addPlugin(resolve('plugins/routeMounted.js'))
     addPlugin(resolve('plugins/storeRegister.js'))
     addPlugin(resolve('plugins/isWebFrontendHostname.js'))
